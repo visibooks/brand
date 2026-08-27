@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!--
+    App icon: filled rounded square (r = 18% of side, per brand sheet)
+    with the mark knocked out at 54% width, optically centered.
+    For macOS .icns, inset this whole tile to Apple's icon grid margins
+    rather than exporting full-bleed.
+  -->
+  <rect width="512" height="512" rx="92" fill="#000"/>
+  <g transform="translate(118 95) scale(2.76)" fill="#fff">
+    <path d="M25 0 L50.5 0 L50.5 117 L0 117 L0 29 Z"/>
+    <path d="M55.5 0 L100 0 L100 91 L71 117 L55.5 117 Z"/>
+  </g>
+</svg>

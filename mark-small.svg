@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 117" fill="currentColor" color="#000">
+  <!--
+    Small-size optical variant (favicons / ≤24px): wider gutter and
+    slightly deeper chamfers so the silhouette survives rasterization.
+  -->
+  <path d="M27 0 L48 0 L48 117 L0 117 L0 31 Z"/>
+  <path d="M57 0 L100 0 L100 88 L69 117 L57 117 Z"/>
+</svg>
